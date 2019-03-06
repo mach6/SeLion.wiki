@@ -1,0 +1,10 @@
+- [ ] downloadList in ThreadedLauncher
+- [ ]  `-skipDownloads` as an argument to SeLion-Grid
+- [ ]  add tests for Grid, and Client -- capabilities/browser flavors - use sauce for mobile
+- [ ]  remove @Deprecated since 1.2.0
+- [ ]  <test> local FF legacy + gecko when grid supports both (2 different nodes)
+- [ ]  ProcessUtils.getProcessId() call .... 
+- [ ]  Revisit args + ProcessLauncherConfiguration as parameters to Launcher classes -- consolidate?
+- [ ]  Address Deprecation [WARNINGS] in build
+- [ ]  debug, and log server options
+- [ ]  isolate ios-drier and selendroid server code
